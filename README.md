@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿# Práctica 09 · principal
+=======
+﻿# Práctica 09 · repetir
+>>>>>>> repetir
 
 ## Qué es
 Práctica integradora de Git y GitHub.
